@@ -42,7 +42,6 @@ button {
     color: white;
 }
 
-/* ألوان الأزرار لتمييزها وتنسيقها */
 .btn-toggle { background-color: #34495e; }
 .btn-fade { background-color: #e67e22; }
 .btn-slide { background-color: #2ecc71; }
@@ -53,7 +52,6 @@ button:hover {
     transform: translateY(-2px);
 }
 
-/* صندوق العرض والتأثيرات */
 #display-box {
     width: 80%;
     height: 120px;
@@ -69,7 +67,6 @@ button:hover {
     transition: background-color 0.3s ease;
 }
 
-/* الكلاس الخاص بالسلايد الأخير لتجربة الأنماط وتعديل الـ CSS */
 .special-style {
     background-color: #e74c3c !important;
     border: 4px dashed #f1c40f;
